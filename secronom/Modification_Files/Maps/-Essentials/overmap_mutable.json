@@ -7,7 +7,10 @@
     "city_distance": [ 3, 45 ],
     "city_sizes": [ 4, -1 ],
     "occurrences": [ 0, 1 ],
-    "check_for_locations_area": [ { "type": [ "land" ], "from": [ -7, -7, 0 ], "to": [ 7, 7, 0 ] }, { "type": [ "subterranean_empty" ], "from": [ -7, -7, -1 ], "to": [ 7, 7, -1 ] } ],
+    "check_for_locations_area": [
+      { "type": [ "land" ], "from": [ -7, -7, 0 ], "to": [ 7, 7, 0 ] },
+      { "type": [ "subterranean_empty" ], "from": [ -7, -7, -1 ], "to": [ 7, 7, -1 ] }
+    ],
     "rotate": true,
     "flags": [ "MAN_MADE", "URBAN" ],
     "joins": [
@@ -357,6 +360,371 @@
         }
       ],
       [ { "overmap": "road_end", "weight": 1 } ]
+    ]
+  },
+  {
+    "type": "overmap_special",
+    "id": "flesh_forest_mutable",
+    "subtype": "mutable",
+    "locations": [ "forest_without_trail", "subterranean_empty" ],
+    "occurrences": [ 1, 5 ],
+    "priority": 3,
+    "flags": [ "WILDERNESS", "OVERMAP_UNIQUE" ],
+    "check_for_locations_area": [
+      { "type": [ "forest_without_trail" ], "from": [ 3, 3, 0 ], "to": [ -3, -3, 0 ] },
+      { "type": [ "subterranean_empty" ], "from": [ 3, 3, -1 ], "to": [ -3, -3, -4 ] }
+    ],
+    "joins": [ "flesh_forest_to_flesh_forest" ],
+    "overmaps": {
+      "flesh_forest_core": {
+        "overmap": "flesh_forest_5_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "below": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_1": {
+        "overmap": "flesh_forest_1_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_2": {
+        "overmap": "flesh_forest_2_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_3": {
+        "overmap": "flesh_forest_3_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_4": {
+        "overmap": "flesh_forest_4_north",
+        "west": "flesh_forest_to_flesh_forest",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_6": {
+        "overmap": "flesh_forest_6_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "north": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_7": {
+        "overmap": "flesh_forest_7_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_8": {
+        "overmap": "flesh_forest_8_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_9": {
+        "overmap": "flesh_forest_9_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_1": {
+        "overmap": "flesh_forest_bot1_1_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_2": {
+        "overmap": "flesh_forest_bot1_2_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_3": {
+        "overmap": "flesh_forest_bot1_3_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_4": {
+        "overmap": "flesh_forest_bot1_4_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_5": {
+        "overmap": "flesh_forest_bot1_5_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "below": "flesh_forest_to_flesh_forest",
+        "above": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_6": {
+        "overmap": "flesh_forest_bot1_6_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_7": {
+        "overmap": "flesh_forest_bot1_7_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_8": {
+        "overmap": "flesh_forest_bot1_8_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot1_9": {
+        "overmap": "flesh_forest_bot1_9_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_1": {
+        "overmap": "flesh_forest_bot2_1_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_2": {
+        "overmap": "flesh_forest_bot2_2_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_3": {
+        "overmap": "flesh_forest_bot2_3_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_4": {
+        "overmap": "flesh_forest_bot2_4_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_5": {
+        "overmap": "flesh_forest_bot2_5_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "below": "flesh_forest_to_flesh_forest",
+        "above": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_6": {
+        "overmap": "flesh_forest_bot2_6_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_7": {
+        "overmap": "flesh_forest_bot2_7_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_8": {
+        "overmap": "flesh_forest_bot2_8_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot2_9": {
+        "overmap": "flesh_forest_bot2_9_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_1": {
+        "overmap": "flesh_forest_bot3_1_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_2": {
+        "overmap": "flesh_forest_bot3_2_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_3": {
+        "overmap": "flesh_forest_bot3_3_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_4": {
+        "overmap": "flesh_forest_bot3_4_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_5": {
+        "overmap": "flesh_forest_bot3_5_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "below": "flesh_forest_to_flesh_forest",
+        "above": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_6": {
+        "overmap": "flesh_forest_bot3_6_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_7": {
+        "overmap": "flesh_forest_bot3_7_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_8": {
+        "overmap": "flesh_forest_bot3_8_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_bot3_9": {
+        "overmap": "flesh_forest_bot3_9_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_1": {
+        "overmap": "flesh_forest_boss_1_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_2": {
+        "overmap": "flesh_forest_boss_2_north",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_3": {
+        "overmap": "flesh_forest_boss_3_north",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_4": {
+        "overmap": "flesh_forest_boss_4_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_5": {
+        "overmap": "flesh_forest_boss_5_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest",
+        "above": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_6": {
+        "overmap": "flesh_forest_boss_6_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_7": {
+        "overmap": "flesh_forest_boss_7_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_8": {
+        "overmap": "flesh_forest_boss_8_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_boss_9": {
+        "overmap": "flesh_forest_boss_9_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_join": {
+        "overmap": "flesh_forest_vfar_north",
+        "north": "flesh_forest_to_flesh_forest",
+        "east": "flesh_forest_to_flesh_forest",
+        "south": "flesh_forest_to_flesh_forest",
+        "west": "flesh_forest_to_flesh_forest"
+      },
+      "flesh_forest_end": { "overmap": "flesh_forest_vfaraway_north", "north": "flesh_forest_to_flesh_forest" },
+      "flesh_forest_fill": {
+        "overmap": "flesh_forest_vfaraway_north",
+        "north": { "id": "flesh_forest_to_flesh_forest", "type": "available" },
+        "east": { "id": "flesh_forest_to_flesh_forest", "type": "available" },
+        "west": { "id": "flesh_forest_to_flesh_forest", "type": "available" }
+      }
+    },
+    "root": "flesh_forest_core",
+    "phases": [
+      [
+        {
+          "name": "flesh_forest_core",
+          "chunk": [
+            { "overmap": "flesh_forest_1", "pos": [ -1, -1, 0 ] },
+            { "overmap": "flesh_forest_2", "pos": [ 0, -1, 0 ] },
+            { "overmap": "flesh_forest_3", "pos": [ 1, -1, 0 ] },
+            { "overmap": "flesh_forest_4", "pos": [ -1, 0, 0 ] },
+            { "overmap": "flesh_forest_6", "pos": [ 1, 0, 0 ] },
+            { "overmap": "flesh_forest_7", "pos": [ -1, 1, 0 ] },
+            { "overmap": "flesh_forest_8", "pos": [ 0, 1, 0 ] },
+            { "overmap": "flesh_forest_9", "pos": [ 1, 1, 0 ] },
+            { "overmap": "flesh_forest_bot1_5", "pos": [ 0, 0, -1 ] },
+            { "overmap": "flesh_forest_bot1_1", "pos": [ -1, -1, -1 ] },
+            { "overmap": "flesh_forest_bot1_2", "pos": [ 0, -1, -1 ] },
+            { "overmap": "flesh_forest_bot1_3", "pos": [ 1, -1, -1 ] },
+            { "overmap": "flesh_forest_bot1_4", "pos": [ -1, 0, -1 ] },
+            { "overmap": "flesh_forest_bot1_6", "pos": [ 1, 0, -1 ] },
+            { "overmap": "flesh_forest_bot1_7", "pos": [ -1, 1, -1 ] },
+            { "overmap": "flesh_forest_bot1_8", "pos": [ 0, 1, -1 ] },
+            { "overmap": "flesh_forest_bot1_9", "pos": [ 1, 1, -1 ] },
+            { "overmap": "flesh_forest_bot2_5", "pos": [ 0, 0, -2 ] },
+            { "overmap": "flesh_forest_bot2_1", "pos": [ -1, -1, -2 ] },
+            { "overmap": "flesh_forest_bot2_2", "pos": [ 0, -1, -2 ] },
+            { "overmap": "flesh_forest_bot2_3", "pos": [ 1, -1, -2 ] },
+            { "overmap": "flesh_forest_bot2_4", "pos": [ -1, 0, -2 ] },
+            { "overmap": "flesh_forest_bot2_6", "pos": [ 1, 0, -2 ] },
+            { "overmap": "flesh_forest_bot2_7", "pos": [ -1, 1, -2 ] },
+            { "overmap": "flesh_forest_bot2_8", "pos": [ 0, 1, -2 ] },
+            { "overmap": "flesh_forest_bot2_9", "pos": [ 1, 1, -2 ] },
+            { "overmap": "flesh_forest_bot3_5", "pos": [ 0, 0, -3 ] },
+            { "overmap": "flesh_forest_bot3_1", "pos": [ -1, -1, -3 ] },
+            { "overmap": "flesh_forest_bot3_2", "pos": [ 0, -1, -3 ] },
+            { "overmap": "flesh_forest_bot3_3", "pos": [ 1, -1, -3 ] },
+            { "overmap": "flesh_forest_bot3_4", "pos": [ -1, 0, -3 ] },
+            { "overmap": "flesh_forest_bot3_6", "pos": [ 1, 0, -3 ] },
+            { "overmap": "flesh_forest_bot3_7", "pos": [ -1, 1, -3 ] },
+            { "overmap": "flesh_forest_bot3_8", "pos": [ 0, 1, -3 ] },
+            { "overmap": "flesh_forest_bot3_9", "pos": [ 1, 1, -3 ] },
+            { "overmap": "flesh_forest_boss_5", "pos": [ 0, 0, -4 ] },
+            { "overmap": "flesh_forest_boss_1", "pos": [ -1, -1, -4 ] },
+            { "overmap": "flesh_forest_boss_2", "pos": [ 0, -1, -4 ] },
+            { "overmap": "flesh_forest_boss_3", "pos": [ 1, -1, -4 ] },
+            { "overmap": "flesh_forest_boss_4", "pos": [ -1, 0, -4 ] },
+            { "overmap": "flesh_forest_boss_6", "pos": [ 1, 0, -4 ] },
+            { "overmap": "flesh_forest_boss_7", "pos": [ -1, 1, -4 ] },
+            { "overmap": "flesh_forest_boss_8", "pos": [ 0, 1, -4 ] },
+            { "overmap": "flesh_forest_boss_9", "pos": [ 1, 1, -4 ] }
+          ],
+          "max": 1
+        }
+      ],
+      [
+        { "overmap": "flesh_forest_join", "weight": 155 },
+        { "overmap": "flesh_forest_end", "weight": 50 },
+        { "overmap": "flesh_forest_fill", "weight": 1 }
+      ]
     ]
   }
 ]

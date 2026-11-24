@@ -1,89 +1,196 @@
 [
   {
+    "om_terrain": "flesh_forest_vfaraway",
+    "type": "mapgen",
     "object": {
-      "predecessor_mapgen": "forest_thick",
-      "place_monster": [ { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 11 } ],
-      "place_terrain": [ { "ter": "t_region_groundcover_forest", "x": 11, "y": 11 } ],
-      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
-    },
-    "om_terrain": [ "flesh_forest_vfaraway" ],
-    "type": "mapgen"
+      "rows": [
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000",
+        "000000000000000000000000"
+      ],
+      "place_monster": [ { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 } ],
+      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ],
+      "palettes": [ "secro_flesh_forest_palette" ]
+    }
   },
   {
+    "om_terrain": "flesh_forest_vfar",
+    "type": "mapgen",
     "object": {
-      "predecessor_mapgen": "forest_thick",
-      "place_monster": [
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 11 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 }
+      "rows": [
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111",
+        "111111111111111111111111"
       ],
-      "place_terrain": [
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 12 }
-      ],
-      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
-    },
-    "om_terrain": [ "flesh_forest_vfar" ],
-    "type": "mapgen"
-  },
-  {
-    "object": {
-      "predecessor_mapgen": "forest_thick",
       "place_monster": [
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 11 },
         { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 11 }
-      ],
-      "place_terrain": [
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 12 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 11 }
-      ],
-      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
-    },
-    "om_terrain": [ "flesh_forest_far" ],
-    "type": "mapgen"
-  },
-  {
-    "object": {
-      "predecessor_mapgen": "forest_thick",
-      "place_monster": [
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 11 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 11 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 12 }
-      ],
-      "place_terrain": [
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 12 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 12 }
-      ],
-      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
-    },
-    "om_terrain": [ "flesh_forest_mid" ],
-    "type": "mapgen"
-  },
-  {
-    "object": {
-      "predecessor_mapgen": "forest_thick",
-      "place_monster": [
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 11 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 11 },
-        { "monster": "mon_sflesh_veinstalk_initial", "x": 11, "y": 12 },
         { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 12 }
       ],
-      "place_terrain": [
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 12 },
-        { "ter": "t_region_groundcover_forest", "x": 12, "y": 11 },
-        { "ter": "t_region_groundcover_forest", "x": 11, "y": 12 },
-        { "ter": "t_region_groundcover_forest", "x": 13, "y": 12 }
+      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ],
+      "palettes": [ "secro_flesh_forest_palette" ]
+    }
+  },
+  {
+    "om_terrain": "flesh_forest_far",
+    "type": "mapgen",
+    "object": {
+      "rows": [
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222",
+        "222222222222222222222222"
       ],
-      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
-    },
-    "om_terrain": [ "flesh_forest_near" ],
-    "type": "mapgen"
+      "place_monster": [
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 13 }
+      ],
+      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ],
+      "palettes": [ "secro_flesh_forest_palette" ]
+    }
+  },
+  {
+    "om_terrain": "flesh_forest_mid",
+    "type": "mapgen",
+    "object": {
+      "rows": [
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333",
+        "333333333333333333333333"
+      ],
+      "place_monster": [
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 13 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 13 }
+      ],
+      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ],
+      "palettes": [ "secro_flesh_forest_palette" ]
+    }
+  },
+  {
+    "om_terrain": "flesh_forest_near",
+    "type": "mapgen",
+    "object": {
+      "rows": [
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444",
+        "444444444444444444444444"
+      ],
+      "place_monster": [
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 12 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 12, "y": 13 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 13, "y": 13 },
+        { "monster": "mon_sflesh_veinstalk_initial", "x": 14, "y": 14 }
+      ],
+      "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ],
+      "palettes": [ "secro_flesh_forest_palette" ]
+    }
   },
   {
     "//": "This is the center part of the forest. All crimson horrors will appear MORE often at this area.",
@@ -257,9 +364,9 @@
       "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
     },
     "om_terrain": [
-      [ "flesh_forest_3", "flesh_forest_2", "flesh_forest_1" ],
-      [ "flesh_forest_6", "flesh_forest_5", "flesh_forest_4" ],
-      [ "flesh_forest_9", "flesh_forest_8", "flesh_forest_7" ]
+      [ "flesh_forest_1", "flesh_forest_2", "flesh_forest_3" ],
+      [ "flesh_forest_4", "flesh_forest_5", "flesh_forest_6" ],
+      [ "flesh_forest_7", "flesh_forest_8", "flesh_forest_9" ]
     ],
     "type": "mapgen",
     "weight": 1000
@@ -362,9 +469,9 @@
       "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
     },
     "om_terrain": [
-      [ "flesh_forest_bot1_3", "flesh_forest_bot1_2", "flesh_forest_bot1_1" ],
-      [ "flesh_forest_bot1_6", "flesh_forest_bot1_5", "flesh_forest_bot1_4" ],
-      [ "flesh_forest_bot1_9", "flesh_forest_bot1_8", "flesh_forest_bot1_7" ]
+      [ "flesh_forest_bot1_1", "flesh_forest_bot1_2", "flesh_forest_bot1_3" ],
+      [ "flesh_forest_bot1_4", "flesh_forest_bot1_5", "flesh_forest_bot1_6" ],
+      [ "flesh_forest_bot1_7", "flesh_forest_bot1_8", "flesh_forest_bot1_9" ]
     ],
     "type": "mapgen",
     "weight": 1000
@@ -467,9 +574,9 @@
       "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
     },
     "om_terrain": [
-      [ "flesh_forest_bot2_3", "flesh_forest_bot2_2", "flesh_forest_bot2_1" ],
-      [ "flesh_forest_bot2_6", "flesh_forest_bot2_5", "flesh_forest_bot2_4" ],
-      [ "flesh_forest_bot2_9", "flesh_forest_bot2_8", "flesh_forest_bot2_7" ]
+      [ "flesh_forest_bot2_1", "flesh_forest_bot2_2", "flesh_forest_bot2_3" ],
+      [ "flesh_forest_bot2_4", "flesh_forest_bot2_5", "flesh_forest_bot2_6" ],
+      [ "flesh_forest_bot2_7", "flesh_forest_bot2_8", "flesh_forest_bot2_9" ]
     ],
     "type": "mapgen",
     "weight": 1000
@@ -571,9 +678,9 @@
       "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
     },
     "om_terrain": [
-      [ "flesh_forest_bot3_3", "flesh_forest_bot3_2", "flesh_forest_bot3_1" ],
-      [ "flesh_forest_bot3_6", "flesh_forest_bot3_5", "flesh_forest_bot3_4" ],
-      [ "flesh_forest_bot3_9", "flesh_forest_bot3_8", "flesh_forest_bot3_7" ]
+      [ "flesh_forest_bot3_1", "flesh_forest_bot3_2", "flesh_forest_bot3_3" ],
+      [ "flesh_forest_bot3_4", "flesh_forest_bot3_5", "flesh_forest_bot3_6" ],
+      [ "flesh_forest_bot3_7", "flesh_forest_bot3_8", "flesh_forest_bot3_9" ]
     ],
     "type": "mapgen",
     "weight": 1000
@@ -671,9 +778,9 @@
       "flags": [ "ERASE_ALL_BEFORE_PLACING_TERRAIN" ]
     },
     "om_terrain": [
-      [ "flesh_forest_boss_3", "flesh_forest_boss_2", "flesh_forest_boss_1" ],
-      [ "flesh_forest_boss_6", "flesh_forest_boss_5", "flesh_forest_boss_4" ],
-      [ "flesh_forest_boss_9", "flesh_forest_boss_8", "flesh_forest_boss_7" ]
+      [ "flesh_forest_boss_1", "flesh_forest_boss_2", "flesh_forest_boss_3" ],
+      [ "flesh_forest_boss_4", "flesh_forest_boss_5", "flesh_forest_boss_6" ],
+      [ "flesh_forest_boss_7", "flesh_forest_boss_8", "flesh_forest_boss_9" ]
     ],
     "type": "mapgen",
     "weight": 1000

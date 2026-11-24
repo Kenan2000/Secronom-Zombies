@@ -1,0 +1,20 @@
+[
+  {
+    "type": "palette",
+    "id": "secro_flesh_forest_palette",
+    "terrain": {
+      "0": [ [ "t_region_groundcover_forest", 7 ], [ "t_region_tree", 1 ] ],
+      "1": [ [ "t_region_groundcover_forest", 6 ], [ "t_region_tree", 1 ] ],
+      "2": [ [ "t_region_groundcover_forest", 5 ], [ "t_region_tree", 1 ] ],
+      "3": [ [ "t_region_groundcover_forest", 4 ], [ "t_region_tree", 1 ] ],
+      "4": [ [ "t_region_groundcover_forest", 3 ], [ "t_region_tree", 1 ] ]
+    },
+    "furniture": {
+      "0": [ [ "f_null", 2500 ], [ "f_boulder_small", 3 ], [ "f_boulder_medium", 2 ], [ "f_boulder_large", 1 ] ],
+      "1": [ [ "f_null", 2400 ], [ "f_boulder_small", 3 ], [ "f_boulder_medium", 2 ], [ "f_boulder_large", 1 ] ],
+      "2": [ [ "f_null", 2300 ], [ "f_boulder_small", 3 ], [ "f_boulder_medium", 2 ], [ "f_boulder_large", 1 ] ],
+      "3": [ [ "f_null", 2200 ], [ "f_boulder_small", 3 ], [ "f_boulder_medium", 2 ], [ "f_boulder_large", 1 ] ],
+      "4": [ [ "f_null", 2100 ], [ "f_boulder_small", 3 ], [ "f_boulder_medium", 2 ], [ "f_boulder_large", 1 ] ]
+    }
+  }
+]
