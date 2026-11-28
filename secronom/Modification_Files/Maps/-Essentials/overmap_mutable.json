@@ -367,7 +367,7 @@
     "id": "flesh_forest_mutable",
     "subtype": "mutable",
     "locations": [ "forest_without_trail", "subterranean_empty" ],
-    "occurrences": [ 1, 5 ],
+    "occurrences": [ 1, 10 ],
     "priority": 3,
     "flags": [ "WILDERNESS", "OVERMAP_UNIQUE" ],
     "check_for_locations_area": [

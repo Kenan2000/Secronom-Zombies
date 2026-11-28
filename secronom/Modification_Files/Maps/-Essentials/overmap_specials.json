@@ -207,7 +207,7 @@
       { "point": [ 0, 0, -2 ], "overmap": "flesh_cavern_boss" }
     ],
     "locations": [ "forest" ],
-    "occurrences": [ 0, 0 ],
-    "flags": [ "WILDERNESS" ]
+    "occurrences": [ 1, 5 ],
+    "flags": [ "WILDERNESS", "OVERMAP_UNIQUE" ]
   }
 ]
